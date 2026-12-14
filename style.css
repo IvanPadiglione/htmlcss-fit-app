@@ -208,3 +208,50 @@ body {
     color: #2c3e50;
     margin-top: 10px;
 }
+
+.nav-footer {
+    background: #2c3e50;
+    padding: 0;
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 500px;
+    display: flex;
+}
+
+.nav-item {
+    width: 25%;
+    text-align: center;
+    padding: 15px 0;
+    color: #bdc3c7;
+    text-decoration: none;
+    font-size: 0.8rem;
+    border-right: 1px solid #34495e;
+}
+
+.nav-item:last-child {
+    border-right: none;
+}
+
+.nav-icon {
+    display: block;
+    font-size: 1.2rem;
+    margin-bottom: 3px;
+}
+
+.quote-box {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    margin: 20px;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    position: relative;
+    font-style: italic;
+}
+
+.bottom-spacer {
+    height: 80px;
+}
