@@ -117,3 +117,62 @@ body {
     background: #e74c3c;
     color: white;
 }
+
+.exercise-item {
+    background: #f8f9fa;
+    margin: 8px 0;
+    padding: 15px;
+    border-radius: 8px;
+    border-left: 4px solid #bdc3c7;
+}
+
+.exercise-name {
+    font-weight: bold;
+    color: #2c3e50;
+    margin-bottom: 5px;
+}
+
+.exercise-reps {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.goals-container {
+    background: white;
+    margin: 20px;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+
+.goal-input-group {
+    margin: 15px 0;
+}
+
+.goal-input-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #2c3e50;
+}
+
+.goal-input-group input,
+.goal-input-group select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+.save-btn {
+    background: #667eea;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 15px;
+}
